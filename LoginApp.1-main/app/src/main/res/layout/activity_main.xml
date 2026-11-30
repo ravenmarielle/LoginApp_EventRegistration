@@ -5,8 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical">
-
-    <!-- Header band at the top -->
+    
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -40,8 +39,7 @@
             android:textStyle="bold" />
 
     </LinearLayout>
-
-    <!-- Form card -->
+    
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -103,7 +101,6 @@
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
 
-    <!-- Opens the RelativeLayout version of the page -->
     <Button
         android:id="@+id/open_relative_button"
         style="?attr/materialButtonOutlinedStyle"
